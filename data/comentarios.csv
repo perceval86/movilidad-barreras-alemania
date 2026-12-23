@@ -1,0 +1,71 @@
+modo,tema,n,comentarios,sustantivos
+coche,coste,34,860,291
+coche,"tiempo, horarios y fiabilidad",19,860,291
+coche,seguridad y comportamiento de otros,10,860,291
+coche,"salud, edad o discapacidad",21,860,291
+coche,infraestructura y oferta,24,860,291
+coche,medio ambiente,4,860,291
+coche,"comodidad, equipaje o niños",9,860,291
+coche,clima y estaciones,8,860,291
+coche,preferencia o hábito,41,860,291
+coche,sin tema asignado,163,860,291
+transporte público local,coste,6,622,174
+transporte público local,"tiempo, horarios y fiabilidad",25,622,174
+transporte público local,seguridad y comportamiento de otros,8,622,174
+transporte público local,"salud, edad o discapacidad",6,622,174
+transporte público local,infraestructura y oferta,12,622,174
+transporte público local,medio ambiente,1,622,174
+transporte público local,"comodidad, equipaje o niños",9,622,174
+transporte público local,clima y estaciones,2,622,174
+transporte público local,preferencia o hábito,2,622,174
+transporte público local,sin tema asignado,117,622,174
+bicicleta,coste,2,429,126
+bicicleta,"tiempo, horarios y fiabilidad",5,429,126
+bicicleta,seguridad y comportamiento de otros,15,429,126
+bicicleta,"salud, edad o discapacidad",12,429,126
+bicicleta,infraestructura y oferta,7,429,126
+bicicleta,medio ambiente,2,429,126
+bicicleta,"comodidad, equipaje o niños",6,429,126
+bicicleta,clima y estaciones,4,429,126
+bicicleta,preferencia o hábito,9,429,126
+bicicleta,sin tema asignado,78,429,126
+a pie,coste,0,437,84
+a pie,"tiempo, horarios y fiabilidad",5,437,84
+a pie,seguridad y comportamiento de otros,3,437,84
+a pie,"salud, edad o discapacidad",6,437,84
+a pie,infraestructura y oferta,5,437,84
+a pie,medio ambiente,0,437,84
+a pie,"comodidad, equipaje o niños",4,437,84
+a pie,clima y estaciones,2,437,84
+a pie,preferencia o hábito,0,437,84
+a pie,sin tema asignado,66,437,84
+avión,coste,9,383,88
+avión,"tiempo, horarios y fiabilidad",3,383,88
+avión,seguridad y comportamiento de otros,4,383,88
+avión,"salud, edad o discapacidad",2,383,88
+avión,infraestructura y oferta,8,383,88
+avión,medio ambiente,4,383,88
+avión,"comodidad, equipaje o niños",8,383,88
+avión,clima y estaciones,0,383,88
+avión,preferencia o hábito,2,383,88
+avión,sin tema asignado,53,383,88
+taxi/VTC,coste,10,308,54
+taxi/VTC,"tiempo, horarios y fiabilidad",3,308,54
+taxi/VTC,seguridad y comportamiento de otros,1,308,54
+taxi/VTC,"salud, edad o discapacidad",1,308,54
+taxi/VTC,infraestructura y oferta,6,308,54
+taxi/VTC,medio ambiente,0,308,54
+taxi/VTC,"comodidad, equipaje o niños",1,308,54
+taxi/VTC,clima y estaciones,1,308,54
+taxi/VTC,preferencia o hábito,0,308,54
+taxi/VTC,sin tema asignado,35,308,54
+bici/patinete compartido,coste,3,336,86
+bici/patinete compartido,"tiempo, horarios y fiabilidad",2,336,86
+bici/patinete compartido,seguridad y comportamiento de otros,5,336,86
+bici/patinete compartido,"salud, edad o discapacidad",5,336,86
+bici/patinete compartido,infraestructura y oferta,5,336,86
+bici/patinete compartido,medio ambiente,0,336,86
+bici/patinete compartido,"comodidad, equipaje o niños",0,336,86
+bici/patinete compartido,clima y estaciones,0,336,86
+bici/patinete compartido,preferencia o hábito,1,336,86
+bici/patinete compartido,sin tema asignado,66,336,86

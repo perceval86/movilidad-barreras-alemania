@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quién queda fuera de la movilidad · Barreras percibidas en Alemania (2024)</title>
+  <meta name="description" content="Visualización interactiva de las barreras percibidas para desplazarse según género, discapacidad, renta, origen y lugar de residencia. Encuesta en Alemania, 2024.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%23257de0%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero" role="banner">
+    <div class="wrap">
+      <p class="kicker">Visualización de datos · Práctica final</p>
+      <h1>Quién queda fuera de la movilidad</h1>
+      <p class="lead">¿Qué impide a las personas desplazarse, y a quién afecta más? Una encuesta a 3.692 personas en Alemania pregunta por las barreras que perciben en siete medios de transporte. Esta visualización cruza esas respuestas con el género, la discapacidad, la renta, el origen y el lugar de residencia.</p>
+      <div class="hero-figure" aria-live="polite">
+        <span class="hero-num" id="heroNum">+27,5</span>
+        <span class="hero-unit">puntos porcentuales</span>
+        <p class="hero-text" id="heroText">más barreras de coste en coche perciben los hogares con menos de 1.700 € al mes que los de más de 4.000 €.</p>
+      </div>
+      <p class="hero-note">Cada bloque de preguntas solo lo contestó quien decidió <strong>no</strong> usar ese medio en la última semana: las cifras describen a esas personas, no a toda la población.</p>
+    </div>
+  </header>
+
+  <div class="controls" role="region" aria-label="Filtros generales">
+    <div class="wrap controls-row">
+      <label class="ctl">
+        <span>Medio de transporte</span>
+        <select id="selModo"></select>
+      </label>
+      <fieldset class="ctl seg" aria-label="Medida">
+        <legend>Medida</legend>
+        <label><input type="radio" name="medida" value="pct" checked> % de afirmaciones con acuerdo</label>
+        <label><input type="radio" name="medida" value="media"> Puntuación media (1 a 5)</label>
+      </fieldset>
+      <button type="button" id="btnTema" class="btn" aria-pressed="false" title="Cambiar entre tema claro y oscuro">Tema oscuro</button>
+    </div>
+    <div class="wrap controls-info"><span id="modoInfo"></span></div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="wrap">
+
+      <section aria-labelledby="h-comoleer" class="intro-card">
+        <h2 id="h-comoleer">Cómo leer esta visualización</h2>
+        <ul class="howto">
+          <li><strong>Cada afirmación de barrera</strong> se valora de 1 (totalmente en desacuerdo) a 5 (totalmente de acuerdo). Las afirmaciones favorables, como «hay carriles bici», se invierten para que más siempre signifique más barrera.</li>
+          <li><strong>El % con acuerdo</strong> es el porcentaje medio de afirmaciones con las que la persona está de acuerdo (4 o 5). Una diferencia entre grupos se mide en <strong>puntos porcentuales (pp)</strong>.</li>
+          <li><strong>Los tipos de factor</strong> (coste, infraestructura, etc.) son una clasificación propia; no vienen en los datos.</li>
+          <li><strong>La trama rayada</strong> marca grupos con menos de 30 personas: se muestran pero no deben interpretarse. Los intervalos son del 95 %.</li>
+        </ul>
+      </section>
+
+      <section id="panorama" aria-labelledby="h-panorama">
+        <h2 id="h-panorama">1. Panorama: ¿qué tipo de barreras pesa más y para quién?</h2>
+        <p class="sec-lead">Cada fila es un tipo de factor y cada columna, un grupo de personas. Cuanto más oscuro, mayor es el acuerdo con las barreras. Compara <em>dentro de una misma fila</em>: los tipos de factor no son comparables entre sí, porque cada uno reúne un número distinto de afirmaciones.</p>
+        <div class="toolbar">
+          <label class="ctl"><span>Desglosar por</span><select id="selDim"></select></label>
+          <label class="ctl chk"><input type="checkbox" id="chkRef"> Mostrar diferencia respecto a un grupo de referencia</label>
+          <label class="ctl" id="refWrap" hidden><span>Grupo de referencia</span><select id="selRef"></select></label>
+        </div>
+        <figure class="chart" id="fig-heat" aria-labelledby="cap-heat">
+          <figcaption id="cap-heat"></figcaption>
+          <div class="svgwrap" id="heat"></div>
+          <div class="legend" id="heatLegend"></div>
+          <details class="tableview"><summary>Ver como tabla</summary><div id="heatTable"></div></details>
+        </figure>
+      </section>
+
+      <section id="brecha" aria-labelledby="h-brecha">
+        <h2 id="h-brecha">2. Brecha entre dos grupos, con su incertidumbre</h2>
+        <p class="sec-lead">Elige dos grupos de la misma dimensión. Cada punto es la media del grupo y la línea, su intervalo de confianza del 95 %. Si los intervalos se solapan mucho, la diferencia puede deberse al azar de la muestra.</p>
+        <div class="toolbar">
+          <label class="ctl"><span>Grupo A</span><select id="selA"></select></label>
+          <label class="ctl"><span>Grupo B</span><select id="selB"></select></label>
+          <button type="button" class="btn" id="btnSwap">Intercambiar</button>
+        </div>
+        <figure class="chart" id="fig-gap" aria-labelledby="cap-gap">
+          <figcaption id="cap-gap"></figcaption>
+          <div class="svgwrap" id="gap"></div>
+          <details class="tableview"><summary>Ver como tabla</summary><div id="gapTable"></div></details>
+        </figure>
+      </section>
+
+      <section id="cruces" aria-labelledby="h-cruces">
+        <h2 id="h-cruces">3. Cuando las condiciones se suman</h2>
+        <p class="sec-lead">Las personas no pertenecen a un solo grupo. Aquí se cruzan dos dimensiones a la vez. Las filas con pocas personas aparecen rayadas o se omiten: cuanto más se cruza, menos personas quedan en cada celda.</p>
+        <div class="toolbar">
+          <label class="ctl"><span>Dimensión 1</span><select id="selD1"></select></label>
+          <label class="ctl"><span>Dimensión 2</span><select id="selD2"></select></label>
+        </div>
+        <figure class="chart" id="fig-cross" aria-labelledby="cap-cross">
+          <figcaption id="cap-cross"></figcaption>
+          <div class="svgwrap" id="cross"></div>
+          <details class="tableview"><summary>Ver como tabla</summary><div id="crossTable"></div></details>
+        </figure>
+      </section>
+
+      <section id="afirmaciones" aria-labelledby="h-afirm">
+        <h2 id="h-afirm">4. Qué afirmaciones separan más a los dos grupos</h2>
+        <p class="sec-lead">Detrás de cada tipo de factor hay afirmaciones concretas. Estas son las que más se distancian entre el grupo A y el grupo B elegidos arriba, para el medio de transporte seleccionado. Solo se muestran afirmaciones con al menos 30 personas en cada grupo.</p>
+        <figure class="chart" id="fig-items" aria-labelledby="cap-items">
+          <figcaption id="cap-items"></figcaption>
+          <div class="svgwrap" id="items"></div>
+          <details class="tableview"><summary>Ver como tabla</summary><div id="itemsTable"></div></details>
+        </figure>
+      </section>
+
+      <section id="hipotesis" aria-labelledby="h-hip">
+        <h2 id="h-hip">5. ¿Se cumplen las hipótesis de partida?</h2>
+        <p class="sec-lead">Antes de mirar los datos se plantearon seis hipótesis. Cada una se contrastó con una regla fijada de antemano (diferencia con intervalo de confianza del 95 % por <em>bootstrap</em>). El resultado es mixto, y eso también es un hallazgo. Pulsa «Verlo en los gráficos» para llevar la selección a las secciones anteriores.</p>
+        <div class="cards" id="cards"></div>
+      </section>
+
+      <section id="comentarios" aria-labelledby="h-com">
+        <h2 id="h-com">6. Lo que el cuestionario cerrado no recoge</h2>
+        <p class="sec-lead">Al final de cada bloque, la encuesta permitía añadir otras razones en texto libre. De los 3.375 comentarios, la mayoría son «no» o «bien»; aquí se cuentan los comentarios con contenido, agrupados por tema.</p>
+        <figure class="chart" id="fig-com" aria-labelledby="cap-com">
+          <figcaption id="cap-com"></figcaption>
+          <div class="svgwrap" id="com"></div>
+          <details class="tableview"><summary>Ver como tabla</summary><div id="comTable"></div></details>
+        </figure>
+        <p class="note">Codificación automática por palabras clave en alemán sobre comentarios con contenido. Es aproximada: una parte importante de los comentarios no recibe tema y un comentario puede tener varios.</p>
+      </section>
+
+      <section id="metodo" aria-labelledby="h-met" class="method">
+        <h2 id="h-met">Método, límites y fuente</h2>
+        <details open><summary>Datos y preparación</summary>
+          <p>Encuesta <em>Survey on mobility barriers in Germany</em> (Jäntsch, Arnz, Grube y Linssen, 2026), publicada en <a href="https://doi.org/10.5281/zenodo.18682045" rel="noopener">Zenodo</a> con licencia CC BY 4.0. Trabajo de campo en septiembre y noviembre de 2024, población de 18 años o más residente en Alemania; 3.692 casos tras el filtrado lógico de los autores.</p>
+          <p>De las 460 columnas del fichero original se usan las sociodemográficas, las 138 afirmaciones de barreras (siete medios) y los comentarios libres. Los textos de las afirmaciones se tradujeron del alemán, y el tipo de factor y la polaridad de cada una son una propuesta propia. El código de preparación está en <code>scripts/</code>.</p>
+        </details>
+        <details><summary>Cómo se calculan las medidas</summary>
+          <p>Para cada persona, medio y tipo de factor se calcula el porcentaje de afirmaciones con acuerdo (4 o 5), tras invertir las afirmaciones favorables y excluir los factores de uso. El valor de un grupo es la media de esas cifras por persona, con intervalo de confianza normal del 95 %. Los contrastes de hipótesis usan intervalos bootstrap percentil (2.000 remuestreos, semilla fija).</p>
+        </details>
+        <details><summary>Límites y sesgos</summary>
+          <ul>
+            <li>Cada bloque lo contestan solo quienes decidieron no usar ese medio la última semana: no son poblaciones comparables entre medios.</li>
+            <li>Son barreras percibidas, no medidas. La limitación de movilidad no distingue tipo ni gravedad.</li>
+            <li>El cuestionario está en alemán: es probable que las personas con más barreras idiomáticas estén infrarrepresentadas.</li>
+            <li>No hay ponderación: las cifras describen la muestra, no a la población alemana.</li>
+            <li>Los grupos pequeños (género diverso: 80 personas) se muestran con cautela. Las diferencias son asociaciones, no causas.</li>
+          </ul>
+        </details>
+        <details><summary>Accesibilidad</summary>
+          <p>Cada gráfico tiene una vista de tabla con los mismos valores. Las celdas son navegables con el teclado (flechas dentro de un gráfico). Los colores se han comprobado para daltonismo y contraste, el significado nunca depende solo del color (valores impresos, trama para grupos pequeños) y hay tema claro y oscuro. Se respeta la preferencia de movimiento reducido.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Visualización de datos · Máster de Ciencia de Datos (UOC). Código bajo licencia MIT; datos: Jäntsch et al. (2026), CC BY 4.0.</p>
+    </div>
+  </footer>
+
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+  <script src="js/d3.min.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

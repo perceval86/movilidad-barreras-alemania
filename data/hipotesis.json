@@ -1,0 +1,262 @@
+{
+ "H1": {
+  "titulo": "Género y tipo de factor",
+  "datos": {
+   "transporte público local": {
+    "psicologica": {
+     "diff": 7.3088359873523885,
+     "lo": 3.8317315781732093,
+     "hi": 10.93578306793142,
+     "na": 1099,
+     "nb": 831
+    },
+    "coste": {
+     "diff": 3.129602757737402,
+     "lo": -0.5502505330853488,
+     "hi": 6.8772294208615214,
+     "na": 1130,
+     "nb": 866
+    }
+   },
+   "a pie": {
+    "psicologica": {
+     "diff": -0.21035127030360457,
+     "lo": -3.1658274125681185,
+     "hi": 2.627996448653446,
+     "na": 763,
+     "nb": 589
+    },
+    "coste": null
+   }
+  },
+  "regla": "La brecha mujer-hombre en factores psicológicos es positiva (IC95 % > 0) en transporte público y a pie, y mayor que la de coste.",
+  "veredicto": "parcial",
+  "lectura": "En transporte público las mujeres puntúan más que los hombres en factores psicológicos: +7,3 pp (IC95 % 3,8 a 10,9); en coste la diferencia es menor y su intervalo incluye el cero: +3,1 pp (IC95 % -0,6 a 6,9). Al caminar no hay diferencia: -0,2 pp (IC95 % -3,2 a 2,6)."
+ },
+ "H2": {
+  "titulo": "Limitación de movilidad y medio de transporte",
+  "datos": {
+   "transporte público local": {
+    "diff": 4.765347581699139,
+    "lo": 1.589559636023303,
+    "hi": 8.04730541722546,
+    "na": 488,
+    "nb": 1507
+   },
+   "bicicleta": {
+    "diff": 11.045421689468398,
+    "lo": 8.117846502914098,
+    "hi": 13.87708403770519,
+    "na": 385,
+    "nb": 1184
+   },
+   "coche": {
+    "diff": 9.02528703557482,
+    "lo": 6.571712353936675,
+    "hi": 11.478729572187603,
+    "na": 522,
+    "nb": 1934
+   }
+  },
+  "regla": "La diferencia con limitación - sin limitación en infraestructura y capacidad es positiva (IC95 % > 0) en transporte público y bicicleta, y mayor que en coche.",
+  "veredicto": "parcial",
+  "lectura": "Las personas con limitación puntúan más alto en infraestructura y capacidad en los tres modos: transporte público +4,8 pp (IC95 % 1,6 a 8,0), bicicleta +11,0 pp (IC95 % 8,1 a 13,9) y coche +9,0 pp (IC95 % 6,6 a 11,5). La diferencia no es mayor en transporte público que en coche."
+ },
+ "H3": {
+  "titulo": "Género y limitación combinados",
+  "datos": {
+   "coche": {
+    "diff": -8.160269254908833,
+    "lo": -12.69190514699683,
+    "hi": -3.3800743234212276,
+    "n": [
+     298,
+     1108,
+     233,
+     863
+    ]
+   },
+   "transporte público local": {
+    "diff": -7.200751661792893,
+    "lo": -13.11037746109233,
+    "hi": -1.5232478926801987,
+    "n": [
+     279,
+     853,
+     207,
+     664
+    ]
+   },
+   "bicicleta": {
+    "diff": -3.728603801577023,
+    "lo": -9.551783100305464,
+    "hi": 2.2345014453722203,
+    "n": [
+     201,
+     665,
+     163,
+     502
+    ]
+   },
+   "a pie": {
+    "diff": -1.109951939297833,
+    "lo": -5.500204384850322,
+    "hi": 3.4308372626367536,
+    "n": [
+     183,
+     610,
+     162,
+     466
+    ]
+   },
+   "bici/patinete compartido": {
+    "diff": -6.991773967928552,
+    "lo": -15.872033509215418,
+    "hi": 1.7267221085848126,
+    "n": [
+     166,
+     536,
+     154,
+     425
+    ]
+   },
+   "avión": {
+    "diff": -2.339807335402206,
+    "lo": -9.427454730142156,
+    "hi": 5.295796621619038,
+    "n": [
+     200,
+     664,
+     165,
+     512
+    ]
+   },
+   "taxi/VTC": {
+    "diff": -7.572149313313517,
+    "lo": -15.00439142267113,
+    "hi": -0.22629005098951613,
+    "n": [
+     181,
+     598,
+     146,
+     480
+    ]
+   }
+  },
+  "regla": "El efecto de la limitación (con - sin) es mayor en mujeres que en hombres (diferencia de diferencias con IC95 % > 0).",
+  "veredicto": "no apoyada",
+  "lectura": "No se cumple, y en algunos modos ocurre lo contrario: el efecto de la limitación es menor en mujeres que en hombres en 3 de 7 modos (coche, transporte público local, taxi/VTC); en el resto no hay diferencia clara. Es una asociación en la muestra, no una explicación."
+ },
+ "H4": {
+  "titulo": "Renta y coste",
+  "datos": {
+   "coche": {
+    "base": {
+     "diff": 27.5018835120255,
+     "lo": 23.18800428217263,
+     "hi": 31.771570237290316,
+     "na": 525,
+     "nb": 493
+    },
+    "con_limitacion": {
+     "diff": -15.644594239430152,
+     "lo": -27.289839046824056,
+     "hi": -4.325745991523671,
+     "n": [
+      168,
+      79,
+      347,
+      412
+     ]
+    }
+   },
+   "transporte público local": {
+    "base": {
+     "diff": 7.356206008517411,
+     "lo": 1.6158966829987733,
+     "hi": 13.227483503797307,
+     "na": 458,
+     "nb": 377
+    },
+    "con_limitacion": {
+     "diff": 3.7160653510090285,
+     "lo": -9.536092982640437,
+     "hi": 16.94139254497952,
+     "n": [
+      156,
+      72,
+      290,
+      303
+     ]
+    }
+   },
+   "bicicleta": {
+    "base": {
+     "diff": 18.841032043279235,
+     "lo": 11.655049244000555,
+     "hi": 25.65525731724232,
+     "na": 324,
+     "nb": 267
+    },
+    "con_limitacion": {
+     "diff": -31.881578201229793,
+     "lo": -50.8911458206311,
+     "hi": -11.85278032092708,
+     "n": [
+      102,
+      41,
+      215,
+      223
+     ]
+    }
+   }
+  },
+  "regla": "La diferencia renta baja (< 1.700 €) - renta alta (>= 4.000 €) en factores de coste es positiva (IC95 % > 0); y mayor con limitación de movilidad.",
+  "veredicto": "parcial",
+  "lectura": "Los hogares de renta baja puntúan más en factores de coste que los de renta alta: coche +27,5 pp (IC95 % 23,2 a 31,8), transporte público +7,4 pp (IC95 % 1,6 a 13,2) y bicicleta +18,8 pp (IC95 % 11,7 a 25,7). Pero la brecha no crece con la limitación de movilidad: en coche y bicicleta es menor."
+ },
+ "H5": {
+  "titulo": "Lugar de residencia y carnet de conducir",
+  "datos": {
+   "base": {
+    "diff": 9.025745941796998,
+    "lo": 5.691511211597235,
+    "hi": 12.46875151585189,
+    "na": 788,
+    "nb": 593
+   },
+   "sin_carnet": {
+    "diff": 2.0066404788626997,
+    "lo": -7.659827441077454,
+    "hi": 11.5592265245043,
+    "na": 88,
+    "nb": 81
+   },
+   "con_carnet": {
+    "diff": 9.724014136904763,
+    "lo": 5.750913783482137,
+    "hi": 13.583058035714291,
+    "na": 700,
+    "nb": 512
+   }
+  },
+  "regla": "En transporte público, la diferencia pueblo o periferia - gran ciudad en infraestructura y servicio es positiva (IC95 % > 0) y mayor entre quienes no tienen carnet.",
+  "veredicto": "parcial",
+  "lectura": "En transporte público, pueblos y periferias puntúan más que las grandes ciudades en infraestructura y servicio: +9,0 pp (IC95 % 5,7 a 12,5). La diferencia no es mayor sin carnet (+2,0 pp (IC95 % -7,7 a 11,6), grupo pequeño) que con carnet (+9,7 pp (IC95 % 5,8 a 13,6))."
+ },
+ "H6": {
+  "titulo": "Origen migrante e idioma",
+  "datos": {
+   "tecnologica": {
+    "diff": 14.352453102453104,
+    "lo": 6.205733808674985,
+    "hi": 22.013209829386295,
+    "na": 84,
+    "nb": 1870
+   }
+  },
+  "regla": "En transporte público, las personas de origen migrante con dificultades de idioma puntúan más alto en barreras tecnológicas y de información que el resto (IC95 % > 0).",
+  "veredicto": "apoyada",
+  "lectura": "Las personas de origen migrante con dificultades de idioma puntúan más en barreras tecnológicas y de información del transporte público: +14,4 pp (IC95 % 6,2 a 22,0), con solo 84 personas en el grupo."
+ }
+}

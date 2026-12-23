@@ -1,0 +1,105 @@
+{
+ "personas": 3692,
+ "n_modo": {
+  "coche": 2593,
+  "transporte público local": 2087,
+  "bicicleta": 1590,
+  "a pie": 1479,
+  "bici/patinete compartido": 1325,
+  "avión": 1602,
+  "taxi/VTC": 1460
+ },
+ "dims": {
+  "genero": {
+   "etiqueta": "Género",
+   "grupos": [
+    "mujer",
+    "hombre",
+    "diverso"
+   ]
+  },
+  "limitacion": {
+   "etiqueta": "Limitación de movilidad",
+   "grupos": [
+    "sí",
+    "no"
+   ]
+  },
+  "renta": {
+   "etiqueta": "Renta mensual del hogar",
+   "grupos": [
+    "< 850 €",
+    "850-1.700 €",
+    "1.700-2.800 €",
+    "2.800-4.000 €",
+    "4.000-6.000 €",
+    "> 6.000 €"
+   ]
+  },
+  "municipio": {
+   "etiqueta": "Tipo de municipio",
+   "grupos": [
+    "gran ciudad",
+    "ciudad pequeña o mediana",
+    "periferia",
+    "pueblo"
+   ]
+  },
+  "migracion": {
+   "etiqueta": "Origen migrante",
+   "grupos": [
+    "sí",
+    "no"
+   ]
+  },
+  "idioma": {
+   "etiqueta": "Dificultades con el idioma",
+   "grupos": [
+    "sí",
+    "no"
+   ]
+  },
+  "cuidados": {
+   "etiqueta": "Cuidados como ocupación principal",
+   "grupos": [
+    "sí",
+    "no"
+   ]
+  },
+  "edad": {
+   "etiqueta": "Edad",
+   "grupos": [
+    "18-29",
+    "30-44",
+    "45-59",
+    "60+"
+   ]
+  },
+  "carnet": {
+   "etiqueta": "Carnet de conducir",
+   "grupos": [
+    "sí",
+    "no"
+   ]
+  }
+ },
+ "tipos": [
+  "coste",
+  "infraestructura y servicio",
+  "social y normativa",
+  "psicológica (seguridad, miedo)",
+  "capacidad",
+  "tecnológica e información",
+  "motivación y actitud"
+ ],
+ "modos": [
+  "coche",
+  "transporte público local",
+  "bicicleta",
+  "a pie",
+  "bici/patinete compartido",
+  "avión",
+  "taxi/VTC"
+ ],
+ "n_afirmaciones": 120
+}
